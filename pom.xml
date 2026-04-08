@@ -130,7 +130,7 @@
     <github.global.server>github</github.global.server>
     <maven.compiler.release>8</maven.compiler.release>
     <maven.reporting.version>3.1.1</maven.reporting.version>
-    <maven.version>3.3.9</maven.version>
+    <maven.version>3.8.1</maven.version>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <sonatypeOssDistMgmtSnapshotsUrl>https://oss.sonatype.org/content/repositories/snapshots/</sonatypeOssDistMgmtSnapshotsUrl>
     <last.scala2_12.release>2.12.19</last.scala2_12.release>
@@ -165,7 +165,7 @@
     <dependency>
       <groupId>org.codehaus.plexus</groupId>
       <artifactId>plexus-utils</artifactId>
-      <version>4.0.1</version>
+      <version>4.0.3</version>
     </dependency>
     <dependency>
       <groupId>org.codehaus.plexus</groupId>
